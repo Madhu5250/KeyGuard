@@ -1,0 +1,9 @@
+app_backup.py
+app_old.py
+keyguard.db
+*.db
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
